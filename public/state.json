@@ -1,141 +1,141 @@
 {
-  "timestamp": "2026-11-27T22:49:34.001Z",
-  "headline": "Swim Mistress — Calm field",
-  "intensity": 0.48,
+  "timestamp": "2026-11-28T13:16:47.530Z",
+  "headline": "Swim Mistress — Convergence point",
+  "intensity": 0.73,
   "ui_theme": {
-    "bar_color": "#2a9d8f",
-    "bar_glow": "rgba(42, 157, 143, 0.4)",
-    "transition_speed": "1s"
+    "bar_color": "#e76f51",
+    "bar_glow": "rgba(231, 111, 81, 0.6)",
+    "transition_speed": "0.4s"
   },
   "region_weights": {
-    "namerica": 43,
+    "namerica": 44,
     "europe": 59,
-    "latam": 40,
-    "asia": 42,
-    "mideast": 19,
-    "oceania": 11,
-    "africa": 10
+    "latam": 39,
+    "asia": 46,
+    "mideast": 20,
+    "oceania": 13,
+    "africa": 7
   },
   "layout": [
     {
       "id": "nyt",
       "cat": "namerica",
       "name": "New York Times",
-      "weight": 26,
+      "weight": 28,
       "x": 0,
       "y": 0,
-      "w": 280,
-      "h": 382
+      "w": 292,
+      "h": 388
     },
     {
       "id": "peop",
       "cat": "asia",
       "name": "People's Daily",
-      "weight": 23,
+      "weight": 24,
       "x": 0,
-      "y": 382,
-      "w": 280,
-      "h": 338
-    },
-    {
-      "id": "lemon",
-      "cat": "europe",
-      "name": "Le Monde",
-      "weight": 22,
-      "x": 280,
-      "y": 0,
-      "w": 246,
-      "h": 368
+      "y": 388,
+      "w": 292,
+      "h": 332
     },
     {
       "id": "clar",
       "cat": "latam",
       "name": "Clarín",
-      "weight": 21,
-      "x": 280,
-      "y": 368,
-      "w": 246,
-      "h": 352
-    },
-    {
-      "id": "guar",
-      "cat": "europe",
-      "name": "The Guardian",
-      "weight": 19,
-      "x": 526,
+      "weight": 22,
+      "x": 292,
       "y": 0,
-      "w": 326,
-      "h": 240
-    },
-    {
-      "id": "folh",
-      "cat": "latam",
-      "name": "Folha de S.Paulo",
-      "weight": 19,
-      "x": 526,
-      "y": 240,
-      "w": 326,
-      "h": 240
+      "w": 247,
+      "h": 360
     },
     {
       "id": "asahi",
       "cat": "asia",
       "name": "Asahi Shimbun",
-      "weight": 19,
-      "x": 526,
-      "y": 480,
-      "w": 326,
-      "h": 240
+      "weight": 22,
+      "x": 292,
+      "y": 360,
+      "w": 247,
+      "h": 360
+    },
+    {
+      "id": "lemon",
+      "cat": "europe",
+      "name": "Le Monde",
+      "weight": 21,
+      "x": 539,
+      "y": 0,
+      "w": 342,
+      "h": 248
+    },
+    {
+      "id": "guar",
+      "cat": "europe",
+      "name": "The Guardian",
+      "weight": 20,
+      "x": 539,
+      "y": 248,
+      "w": 342,
+      "h": 236
     },
     {
       "id": "alj",
       "cat": "mideast",
       "name": "Al Jazeera",
-      "weight": 19,
-      "x": 851,
-      "y": 0,
-      "w": 220,
-      "h": 355
+      "weight": 20,
+      "x": 539,
+      "y": 484,
+      "w": 342,
+      "h": 236
     },
     {
       "id": "spieg",
       "cat": "europe",
       "name": "Der Spiegel",
       "weight": 18,
-      "x": 1072,
+      "x": 881,
       "y": 0,
-      "w": 208,
+      "w": 205,
+      "h": 355
+    },
+    {
+      "id": "folh",
+      "cat": "latam",
+      "name": "Folha de S.Paulo",
+      "weight": 17,
+      "x": 1086,
+      "y": 0,
+      "w": 194,
       "h": 355
     },
     {
       "id": "wapo",
       "cat": "namerica",
       "name": "Washington Post",
-      "weight": 17,
-      "x": 851,
+      "weight": 16,
+      "x": 881,
       "y": 355,
-      "w": 192,
-      "h": 365
+      "w": 321,
+      "h": 201
     },
     {
       "id": "smh",
       "cat": "oceania",
       "name": "Sydney Morning Herald",
-      "weight": 11,
-      "x": 1043,
-      "y": 355,
-      "w": 237,
-      "h": 191
+      "weight": 13,
+      "x": 881,
+      "y": 556,
+      "w": 321,
+      "h": 164
     },
     {
       "id": "nat",
       "cat": "africa",
       "name": "Daily Nation",
-      "weight": 10,
-      "x": 1043,
-      "y": 546,
-      "w": 237,
-      "h": 174
+      "weight": 7,
+      "x": 1202,
+      "y": 355,
+      "w": 78,
+      "h": 365
     }
   ]
 }
