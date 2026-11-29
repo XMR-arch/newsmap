@@ -1,19 +1,19 @@
 {
-  "timestamp": "2026-11-29T09:53:26.319Z",
-  "headline": "Swim Mistress — Fragments drifting",
-  "intensity": 0.03,
+  "timestamp": "2026-11-29T18:23:03.290Z",
+  "headline": "Swim Mistress — Density increasing",
+  "intensity": 0.28,
   "ui_theme": {
     "bar_color": "#00f2ff",
     "bar_glow": "rgba(0, 242, 255, 0.5)",
     "transition_speed": "2s"
   },
   "region_weights": {
-    "namerica": 43,
-    "europe": 61,
-    "latam": 44,
-    "asia": 35,
-    "mideast": 22,
-    "oceania": 13,
+    "namerica": 46,
+    "europe": 60,
+    "latam": 34,
+    "asia": 39,
+    "mideast": 20,
+    "oceania": 16,
     "africa": 8
   },
   "layout": [
@@ -24,118 +24,118 @@
       "weight": 25,
       "x": 0,
       "y": 0,
-      "w": 283,
-      "h": 360
-    },
-    {
-      "id": "clar",
-      "cat": "latam",
-      "name": "Clarín",
-      "weight": 25,
-      "x": 0,
-      "y": 360,
-      "w": 283,
-      "h": 360
+      "w": 276,
+      "h": 375
     },
     {
       "id": "guar",
       "cat": "europe",
       "name": "The Guardian",
-      "weight": 24,
-      "x": 283,
-      "y": 0,
-      "w": 266,
-      "h": 368
+      "weight": 23,
+      "x": 0,
+      "y": 375,
+      "w": 276,
+      "h": 345
     },
     {
       "id": "lemon",
       "cat": "europe",
       "name": "Le Monde",
       "weight": 23,
-      "x": 283,
-      "y": 368,
-      "w": 266,
-      "h": 352
-    },
-    {
-      "id": "alj",
-      "cat": "mideast",
-      "name": "Al Jazeera",
-      "weight": 22,
-      "x": 549,
+      "x": 276,
       "y": 0,
-      "w": 334,
-      "h": 268
-    },
-    {
-      "id": "folh",
-      "cat": "latam",
-      "name": "Folha de S.Paulo",
-      "weight": 19,
-      "x": 549,
-      "y": 268,
-      "w": 334,
-      "h": 232
+      "w": 253,
+      "h": 376
     },
     {
       "id": "wapo",
       "cat": "namerica",
       "name": "Washington Post",
-      "weight": 18,
-      "x": 549,
-      "y": 500,
-      "w": 334,
-      "h": 220
-    },
-    {
-      "id": "peop",
-      "cat": "asia",
-      "name": "People's Daily",
-      "weight": 18,
-      "x": 884,
-      "y": 0,
-      "w": 204,
-      "h": 360
+      "weight": 21,
+      "x": 276,
+      "y": 376,
+      "w": 253,
+      "h": 344
     },
     {
       "id": "asahi",
       "cat": "asia",
       "name": "Asahi Shimbun",
-      "weight": 17,
-      "x": 1087,
+      "weight": 20,
+      "x": 528,
       "y": 0,
-      "w": 193,
-      "h": 360
+      "w": 339,
+      "h": 244
+    },
+    {
+      "id": "alj",
+      "cat": "mideast",
+      "name": "Al Jazeera",
+      "weight": 20,
+      "x": 528,
+      "y": 244,
+      "w": 339,
+      "h": 244
+    },
+    {
+      "id": "peop",
+      "cat": "asia",
+      "name": "People's Daily",
+      "weight": 19,
+      "x": 528,
+      "y": 488,
+      "w": 339,
+      "h": 232
+    },
+    {
+      "id": "clar",
+      "cat": "latam",
+      "name": "Clarín",
+      "weight": 18,
+      "x": 867,
+      "y": 0,
+      "w": 219,
+      "h": 340
+    },
+    {
+      "id": "folh",
+      "cat": "latam",
+      "name": "Folha de S.Paulo",
+      "weight": 16,
+      "x": 1086,
+      "y": 0,
+      "w": 194,
+      "h": 340
+    },
+    {
+      "id": "smh",
+      "cat": "oceania",
+      "name": "Sydney Morning Herald",
+      "weight": 16,
+      "x": 867,
+      "y": 340,
+      "w": 326,
+      "h": 203
     },
     {
       "id": "spieg",
       "cat": "europe",
       "name": "Der Spiegel",
       "weight": 14,
-      "x": 884,
-      "y": 360,
-      "w": 306,
-      "h": 187
-    },
-    {
-      "id": "smh",
-      "cat": "oceania",
-      "name": "Sydney Morning Herald",
-      "weight": 13,
-      "x": 884,
-      "y": 547,
-      "w": 306,
-      "h": 173
+      "x": 867,
+      "y": 543,
+      "w": 326,
+      "h": 177
     },
     {
       "id": "nat",
       "cat": "africa",
       "name": "Daily Nation",
       "weight": 8,
-      "x": 1189,
-      "y": 360,
-      "w": 91,
-      "h": 360
+      "x": 1193,
+      "y": 340,
+      "w": 87,
+      "h": 380
     }
   ]
 }
