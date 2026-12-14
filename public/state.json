@@ -1,20 +1,20 @@
 {
-  "timestamp": "2026-12-14T01:49:45.192Z",
-  "headline": "Swim Mistress — Turbulence detected",
-  "intensity": 0.82,
+  "timestamp": "2026-12-14T16:24:51.965Z",
+  "headline": "Swim Mistress — Attention fragmented",
+  "intensity": 0.19,
   "ui_theme": {
-    "bar_color": "#e76f51",
-    "bar_glow": "rgba(231, 111, 81, 0.6)",
-    "transition_speed": "0.4s"
+    "bar_color": "#00f2ff",
+    "bar_glow": "rgba(0, 242, 255, 0.5)",
+    "transition_speed": "2s"
   },
   "region_weights": {
-    "namerica": 46,
-    "europe": 61,
-    "latam": 35,
+    "namerica": 43,
+    "europe": 57,
+    "latam": 37,
     "asia": 45,
-    "mideast": 17,
-    "oceania": 14,
-    "africa": 9
+    "mideast": 21,
+    "oceania": 12,
+    "africa": 7
   },
   "layout": [
     {
@@ -24,7 +24,7 @@
       "weight": 26,
       "x": 0,
       "y": 0,
-      "w": 288,
+      "w": 294,
       "h": 367
     },
     {
@@ -34,108 +34,108 @@
       "weight": 25,
       "x": 0,
       "y": 367,
-      "w": 288,
+      "w": 294,
       "h": 353
     },
     {
       "id": "guar",
       "cat": "europe",
       "name": "The Guardian",
-      "weight": 24,
-      "x": 288,
+      "weight": 23,
+      "x": 294,
       "y": 0,
-      "w": 259,
+      "w": 254,
       "h": 376
     },
     {
-      "id": "lemon",
-      "cat": "europe",
-      "name": "Le Monde",
-      "weight": 22,
-      "x": 288,
+      "id": "alj",
+      "cat": "mideast",
+      "name": "Al Jazeera",
+      "weight": 21,
+      "x": 294,
       "y": 376,
-      "w": 259,
+      "w": 254,
       "h": 344
-    },
-    {
-      "id": "wapo",
-      "cat": "namerica",
-      "name": "Washington Post",
-      "weight": 20,
-      "x": 547,
-      "y": 0,
-      "w": 338,
-      "h": 240
     },
     {
       "id": "clar",
       "cat": "latam",
       "name": "Clarín",
       "weight": 20,
-      "x": 547,
-      "y": 240,
-      "w": 338,
-      "h": 240
+      "x": 548,
+      "y": 0,
+      "w": 329,
+      "h": 253
     },
     {
       "id": "asahi",
       "cat": "asia",
       "name": "Asahi Shimbun",
       "weight": 20,
-      "x": 547,
-      "y": 480,
-      "w": 338,
-      "h": 240
+      "x": 548,
+      "y": 253,
+      "w": 329,
+      "h": 253
     },
     {
-      "id": "alj",
-      "cat": "mideast",
-      "name": "Al Jazeera",
+      "id": "wapo",
+      "cat": "namerica",
+      "name": "Washington Post",
       "weight": 17,
-      "x": 885,
+      "x": 548,
+      "y": 505,
+      "w": 329,
+      "h": 215
+    },
+    {
+      "id": "lemon",
+      "cat": "europe",
+      "name": "Le Monde",
+      "weight": 17,
+      "x": 876,
       "y": 0,
-      "w": 210,
-      "h": 329
+      "w": 202,
+      "h": 350
     },
     {
       "id": "spieg",
       "cat": "europe",
       "name": "Der Spiegel",
-      "weight": 15,
-      "x": 1095,
+      "weight": 17,
+      "x": 1078,
       "y": 0,
-      "w": 185,
-      "h": 329
+      "w": 202,
+      "h": 350
     },
     {
       "id": "folh",
       "cat": "latam",
       "name": "Folha de S.Paulo",
-      "weight": 15,
-      "x": 885,
-      "y": 329,
-      "w": 301,
-      "h": 202
+      "weight": 17,
+      "x": 876,
+      "y": 350,
+      "w": 191,
+      "h": 370
     },
     {
       "id": "smh",
       "cat": "oceania",
       "name": "Sydney Morning Herald",
-      "weight": 14,
-      "x": 885,
-      "y": 531,
-      "w": 301,
-      "h": 189
+      "weight": 12,
+      "x": 1067,
+      "y": 350,
+      "w": 213,
+      "h": 234
     },
     {
       "id": "nat",
       "cat": "africa",
       "name": "Daily Nation",
-      "weight": 9,
-      "x": 1187,
-      "y": 329,
-      "w": 93,
-      "h": 391
+      "weight": 7,
+      "x": 1067,
+      "y": 584,
+      "w": 213,
+      "h": 136
     }
   ]
 }
