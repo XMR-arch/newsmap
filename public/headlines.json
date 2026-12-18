@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-17T23:56:15.585Z",
+  "timestamp": "2026-12-18T03:53:59.032Z",
   "fetched": 24,
   "failed": [
     "wapo",
@@ -11,29 +11,29 @@
     "haar"
   ],
   "headlines": {
-    "nyt": "Howard Lutnick to Face Senate Grilling About Nvidia and Jensen Huang",
-    "lat": "Costa Mesa man fakes being a sheriff&#x27;s captain to get out of ticket. He now faces imprisonment",
-    "glob": "How some Canadians are preparing for a digital disruption",
-    "clar": "Grabois se lanzó como candidato a gobernador bonaerense y suma otro motivo de tensión entre Kicillof y el kirchnerismo",
-    "lnac": "Sesión del Senado, EN VIVO: se votan Presupuesto 2027, Súper RIGI y la Ley Hojarasca de Milei",
-    "folh": "R$ 69 bilh�es para mamatas parlamentares",
-    "tiemp": "Tiene 14 años, muchas medallas sudamericanas y una pared en la que ya no caben más trofeos: este es Gabriel, el prodigioso ajedrecista barranquillero",
-    "univ": "PAN suma a empresario Gustavo Miranda y experredista Greg Sánchez a sus filas; van por Quintana Roo",
+    "nyt": "Senators Skewer Howard Lutnick on Nvidia, Chips and China",
+    "lat": "Sea lion winds up miles away from ocean on a couch at a California home",
+    "glob": "Albertans’ SINs, health care numbers accessed by criminal group, government says",
+    "clar": "“En educación, está en juego el futuro de miles de jóvenes”",
+    "lnac": "La sociedad civil, de nuevo al rescate de los valores democráticos",
+    "folh": "A Fazenda 18: S�rgio Hondjakoff � o campe�o e leva pr�mio de R$ 2 milh�es",
+    "tiemp": "Joven murió arrollado cuando iba a trabajar en Tenjo: familia denuncia que el implicado sería un alto funcionario de la Alcaldía y pide investigación",
+    "univ": "Dante Delgado acusa a Sheinbaum de intervenir en elecciones de Nuevo León; MC anuncia acciones legales",
     "lemon": "En Europe, en rehaussant les taux, la BCE prend le risque d’étouffer peu à peu l’économie : « On dirait Don Quichotte qui se bat contre les moulins à vent ! »",
     "spieg": "Can't Trust Musk: Ukraine Seeks to Build Satellite Network of Its Own",
     "guar": "Egypt to train new police force in Gaza after deal with Trump’s Board of Peace",
     "elpais": "La Fiscalía Europea envía a la Policía a la sede de Vox en busca de documentación sobre el supuesto fraude del Parlamento Europeo",
     "corr": "Codice della strada, ecco cosa cambia e perché non ridurrà il numero delle vittime",
     "volk": "Lees hier het liveblog over de protesten in Frankrijk tussen 17 en 31 oktober terug",
-    "asahi": "警官、拳銃置かせた事件関係者に「気をつけて」　埼玉県警が録音押収",
+    "asahi": "天皇ご一家の新たな愛犬「海鈴」、写真を公開　天皇陛下が撮影",
     "peop": "Young actors imbue old art of Qunqu opera with modernity in central China's Hunan",
-    "hindu": "Deciphering what might be in new round of Epstein files no easy task",
-    "str": "New York passes ‘landmark’ Bill on rules for Amazon deliveries",
-    "nat": "Let’s allow independent commissions to play their constitutional roles",
+    "hindu": "Anthropic rolls out dictation tool for desktop, expands language support",
+    "str": "Anthropic rolls out dictation tool for desktop, expands language support",
+    "nat": "Dear Kenyans, why do we keep running towards our chains?",
     "lmaf": "L’iboga, la drogue gabonaise qui intéresse la recherche mondiale",
-    "smh": "Antisemitism royal commission report LIVE updates: Virginia Bell delivers findings after year-long inquiry",
-    "nzh": "Kiwi killed in Ukraine, MFAT confirms",
-    "alj": "Canada’s Prime Minister Mark Carney urges preparedness for AI cyberattacks",
-    "arab": "How the Houthi siege of Taiz is pushing its health care system toward collapse"
+    "smh": "Plugin hack hits RipCurl, Bonds and Kathmandu, sparking identity theft fears",
+    "nzh": "Police officer shot by fugitive Tom Phillips returns to work",
+    "alj": "Zimbabwe’s diamond crisis leaves workers unpaid and families struggling",
+    "arab": "How Afghan women are resisting the medical school ban"
   }
 }
