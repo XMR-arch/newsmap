@@ -1,141 +1,141 @@
 {
-  "timestamp": "2026-12-18T03:53:50.804Z",
-  "headline": "Swim Mistress — Surface tension rising",
-  "intensity": 0.69,
+  "timestamp": "2026-12-18T10:11:59.218Z",
+  "headline": "Swim Mistress — Turbulence detected",
+  "intensity": 0.28,
   "ui_theme": {
-    "bar_color": "#2a9d8f",
-    "bar_glow": "rgba(42, 157, 143, 0.4)",
-    "transition_speed": "1s"
+    "bar_color": "#00f2ff",
+    "bar_glow": "rgba(0, 242, 255, 0.5)",
+    "transition_speed": "2s"
   },
   "region_weights": {
-    "namerica": 38,
-    "europe": 66,
-    "latam": 38,
-    "asia": 42,
-    "mideast": 21,
-    "oceania": 13,
+    "namerica": 49,
+    "europe": 62,
+    "latam": 44,
+    "asia": 41,
+    "mideast": 23,
+    "oceania": 14,
     "africa": 9
   },
   "layout": [
     {
-      "id": "guar",
-      "cat": "europe",
-      "name": "The Guardian",
-      "weight": 26,
-      "x": 0,
-      "y": 0,
-      "w": 276,
-      "h": 382
-    },
-    {
-      "id": "asahi",
-      "cat": "asia",
-      "name": "Asahi Shimbun",
-      "weight": 23,
-      "x": 0,
-      "y": 382,
-      "w": 276,
-      "h": 338
-    },
-    {
       "id": "nyt",
       "cat": "namerica",
       "name": "New York Times",
-      "weight": 22,
-      "x": 276,
+      "weight": 27,
+      "x": 0,
       "y": 0,
-      "w": 248,
-      "h": 360
-    },
-    {
-      "id": "lemon",
-      "cat": "europe",
-      "name": "Le Monde",
-      "weight": 22,
-      "x": 276,
-      "y": 360,
-      "w": 248,
-      "h": 360
+      "w": 280,
+      "h": 367
     },
     {
       "id": "clar",
       "cat": "latam",
       "name": "Clarín",
-      "weight": 21,
-      "x": 524,
-      "y": 0,
-      "w": 237,
-      "h": 360
+      "weight": 26,
+      "x": 0,
+      "y": 367,
+      "w": 280,
+      "h": 353
     },
     {
-      "id": "alj",
-      "cat": "mideast",
-      "name": "Al Jazeera",
-      "weight": 21,
-      "x": 524,
-      "y": 360,
-      "w": 237,
+      "id": "guar",
+      "cat": "europe",
+      "name": "The Guardian",
+      "weight": 25,
+      "x": 280,
+      "y": 0,
+      "w": 264,
       "h": 360
     },
     {
       "id": "peop",
       "cat": "asia",
       "name": "People's Daily",
-      "weight": 19,
-      "x": 761,
+      "weight": 25,
+      "x": 280,
+      "y": 360,
+      "w": 264,
+      "h": 360
+    },
+    {
+      "id": "alj",
+      "cat": "mideast",
+      "name": "Al Jazeera",
+      "weight": 23,
+      "x": 545,
       "y": 0,
-      "w": 266,
-      "h": 290
+      "w": 238,
+      "h": 368
+    },
+    {
+      "id": "wapo",
+      "cat": "namerica",
+      "name": "Washington Post",
+      "weight": 22,
+      "x": 545,
+      "y": 368,
+      "w": 238,
+      "h": 352
+    },
+    {
+      "id": "lemon",
+      "cat": "europe",
+      "name": "Le Monde",
+      "weight": 19,
+      "x": 783,
+      "y": 0,
+      "w": 255,
+      "h": 283
     },
     {
       "id": "spieg",
       "cat": "europe",
       "name": "Der Spiegel",
       "weight": 18,
-      "x": 1028,
+      "x": 1038,
       "y": 0,
-      "w": 252,
-      "h": 290
+      "w": 242,
+      "h": 283
     },
     {
       "id": "folh",
       "cat": "latam",
       "name": "Folha de S.Paulo",
-      "weight": 17,
-      "x": 761,
-      "y": 290,
-      "w": 311,
-      "h": 222
+      "weight": 18,
+      "x": 783,
+      "y": 283,
+      "w": 297,
+      "h": 231
     },
     {
-      "id": "wapo",
-      "cat": "namerica",
-      "name": "Washington Post",
+      "id": "asahi",
+      "cat": "asia",
+      "name": "Asahi Shimbun",
       "weight": 16,
-      "x": 761,
-      "y": 511,
-      "w": 311,
-      "h": 209
+      "x": 783,
+      "y": 515,
+      "w": 297,
+      "h": 205
     },
     {
       "id": "smh",
       "cat": "oceania",
       "name": "Sydney Morning Herald",
-      "weight": 13,
-      "x": 1072,
-      "y": 290,
-      "w": 208,
-      "h": 254
+      "weight": 14,
+      "x": 1079,
+      "y": 283,
+      "w": 201,
+      "h": 266
     },
     {
       "id": "nat",
       "cat": "africa",
       "name": "Daily Nation",
       "weight": 9,
-      "x": 1072,
-      "y": 544,
-      "w": 208,
-      "h": 176
+      "x": 1079,
+      "y": 549,
+      "w": 201,
+      "h": 171
     }
   ]
 }
