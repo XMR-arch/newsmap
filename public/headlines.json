@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-24T16:27:40.684Z",
+  "timestamp": "2026-12-24T21:23:29.459Z",
   "fetched": 23,
   "failed": [
     "wapo",
@@ -12,28 +12,28 @@
     "haar"
   ],
   "headlines": {
-    "nyt": "Decades Apart, Jane Does Who Fought Fraternities Tell the Same Story",
-    "lat": "Veterinarian says Sheriff&#x27;s Department used her name in cover-up of K-9&#x27;s death, wins $6 million",
-    "glob": "Absence of maple leaf on jerseys at world juniors stirs emotions for some premiers",
-    "clar": "Estados Unidos: ¿Cuánto se ha enriquecido Donald Trump en la Casa Blanca?",
+    "nyt": "How Super Micro, Nvidia’s Oldest Ally, Became a Back Door For Chinese Chip Smuggling",
+    "lat": "Arellano: &#x27;A legitimate revival.&#x27; Why so many young Southern Californians are converting to Catholicism",
+    "glob": "How a prestigious Ontario university treats repeated high school courses, online credits",
+    "clar": "La crisis por el costo de vida se agrava en Irán, un año después de las protestas y en medio de la guerra",
     "lnac": "Santa Claus tracker, en vivo: recorrido y llegada de Papá Noel a EE.UU. esta Navidad 2026",
-    "folh": "Roberto Carlos supera especial sertanejo e crava maior audi�ncia de fim de ano da Globo",
-    "tiemp": "Navidad enlutada en Barranquilla: investigan crimen de adolescente de 14 años que intentó proteger a su madre de un ataque armado",
-    "univ": "Alcaldesa de Donato Guerrea se queda en penal de Almoloya; la vinculan a proceso por peculado",
+    "folh": "Seus investimentos superam a infla��o, mas ser� que preservam seu poder de compra?",
+    "tiemp": "Nochebuena en Barranquilla: cómo reconocer una botella de licor adulterado y por qué los síntomas de intoxicación pueden aparecer muchas horas después",
+    "univ": "Protección Civil alerta por frío, lluvias y posible caída de nieve en Nochebuena; pide evitar pirotecnia",
     "lemon": "EN DIRECT, guerre en Ukraine : la Russie ne pourra pas « voler » Noël aux Ukrainiens, affirme Volodymyr Zelensky",
     "spieg": "Can't Trust Musk: Ukraine Seeks to Build Satellite Network of Its Own",
     "guar": "Trump administration blocked from deporting Somali immigrants admitted as refugees",
-    "elpais": "Rubio rebaja las expectativas sobre una operación inminente en Cuba y Trump asegura: “No tiene petróleo”",
+    "elpais": "El Rey insta en su mensaje de Navidad a superar el clima de división en la nueva etapa política",
     "corr": "Codice della strada, ecco cosa cambia e perché non ridurrà il numero delle vittime",
     "volk": "Lees hier het liveblog over de protesten in Frankrijk tussen 17 en 31 oktober terug",
-    "asahi": "競輪、25日も一部を除き順延・打ち切り　不正アクセスで情報漏洩か",
+    "asahi": "「一日も早く安心して通える場所に」DBSシステム延期に親の思いは",
     "peop": "Young actors imbue old art of Qunqu opera with modernity in central China's Hunan",
-    "hindu": "GST Bills will reduce compliance costs, further ease of doing business: Sitharaman",
-    "str": "Two Indian sailors missing after tanker struck off Oman",
-    "lmaf": "Mohamed Mounir, « El-King » de la pop égyptienne et voix engagée, est mort",
-    "smh": "Lightning strike kills six at soccer tournament in South Africa",
-    "nzh": "Firefighters spend Christmas battling out-of-control Canterbury blaze",
-    "alj": "Two Indian crew missing after tankers struck off Oman coast",
-    "arab": "New Abha airport project targets capacity of over 13m passengers"
+    "hindu": "Muted Christmas celebrations in West Bengal",
+    "str": "Displaced Ukrainian war widow brings Christmas tree to Kyiv memorial for her husband",
+    "lmaf": "Au Maroc, le mariage des mineures persiste, tandis que la réforme du code de la famille se fait attendre",
+    "smh": "‘One shower after another’: Sydney braces for sodden Christmas as winds lash coastline",
+    "nzh": "Loader smashes Wairarapa buildings in ATM theft attempt",
+    "alj": "Jerusalem Daily: Palestinians mark a muted Christmas Eve",
+    "arab": "A coin in Riyadh, a paper knife in London"
   }
 }
