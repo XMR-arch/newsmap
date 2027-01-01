@@ -1,141 +1,141 @@
 {
-  "timestamp": "2027-01-01T02:21:30.028Z",
-  "headline": "Swim Mistress — Convergence point",
-  "intensity": 0.07,
+  "timestamp": "2027-01-01T09:56:31.865Z",
+  "headline": "Swim Mistress — Still waters",
+  "intensity": 0.52,
   "ui_theme": {
-    "bar_color": "#00f2ff",
-    "bar_glow": "rgba(0, 242, 255, 0.5)",
-    "transition_speed": "2s"
+    "bar_color": "#2a9d8f",
+    "bar_glow": "rgba(42, 157, 143, 0.4)",
+    "transition_speed": "1s"
   },
   "region_weights": {
-    "namerica": 44,
-    "europe": 57,
-    "latam": 35,
-    "asia": 34,
-    "mideast": 17,
-    "oceania": 16,
-    "africa": 8
+    "namerica": 39,
+    "europe": 56,
+    "latam": 39,
+    "asia": 37,
+    "mideast": 20,
+    "oceania": 15,
+    "africa": 10
   },
   "layout": [
+    {
+      "id": "clar",
+      "cat": "latam",
+      "name": "Clarín",
+      "weight": 25,
+      "x": 0,
+      "y": 0,
+      "w": 290,
+      "h": 367
+    },
     {
       "id": "nyt",
       "cat": "namerica",
       "name": "New York Times",
       "weight": 24,
       "x": 0,
-      "y": 0,
-      "w": 279,
-      "h": 376
+      "y": 367,
+      "w": 290,
+      "h": 353
     },
     {
       "id": "guar",
       "cat": "europe",
       "name": "The Guardian",
-      "weight": 22,
-      "x": 0,
-      "y": 376,
-      "w": 279,
-      "h": 344
-    },
-    {
-      "id": "wapo",
-      "cat": "namerica",
-      "name": "Washington Post",
-      "weight": 20,
-      "x": 279,
+      "weight": 24,
+      "x": 290,
       "y": 0,
-      "w": 243,
-      "h": 360
-    },
-    {
-      "id": "lemon",
-      "cat": "europe",
-      "name": "Le Monde",
-      "weight": 20,
-      "x": 279,
-      "y": 360,
-      "w": 243,
-      "h": 360
-    },
-    {
-      "id": "clar",
-      "cat": "latam",
-      "name": "Clarín",
-      "weight": 20,
-      "x": 522,
-      "y": 0,
-      "w": 334,
-      "h": 262
+      "w": 261,
+      "h": 393
     },
     {
       "id": "peop",
       "cat": "asia",
       "name": "People's Daily",
-      "weight": 18,
-      "x": 522,
-      "y": 262,
-      "w": 334,
-      "h": 236
+      "weight": 20,
+      "x": 290,
+      "y": 393,
+      "w": 261,
+      "h": 327
     },
     {
       "id": "alj",
       "cat": "mideast",
       "name": "Al Jazeera",
-      "weight": 17,
-      "x": 522,
-      "y": 497,
-      "w": 334,
-      "h": 223
+      "weight": 20,
+      "x": 551,
+      "y": 0,
+      "w": 332,
+      "h": 257
+    },
+    {
+      "id": "lemon",
+      "cat": "europe",
+      "name": "Le Monde",
+      "weight": 19,
+      "x": 551,
+      "y": 257,
+      "w": 332,
+      "h": 244
     },
     {
       "id": "asahi",
       "cat": "asia",
       "name": "Asahi Shimbun",
-      "weight": 16,
-      "x": 855,
+      "weight": 17,
+      "x": 551,
+      "y": 501,
+      "w": 332,
+      "h": 219
+    },
+    {
+      "id": "wapo",
+      "cat": "namerica",
+      "name": "Washington Post",
+      "weight": 15,
+      "x": 883,
       "y": 0,
-      "w": 212,
-      "h": 329
+      "w": 199,
+      "h": 322
     },
     {
       "id": "smh",
       "cat": "oceania",
       "name": "Sydney Morning Herald",
-      "weight": 16,
-      "x": 1068,
-      "y": 0,
-      "w": 212,
-      "h": 329
-    },
-    {
-      "id": "spieg",
-      "cat": "europe",
-      "name": "Der Spiegel",
       "weight": 15,
-      "x": 855,
-      "y": 329,
-      "w": 335,
-      "h": 195
+      "x": 1081,
+      "y": 0,
+      "w": 199,
+      "h": 322
     },
     {
       "id": "folh",
       "cat": "latam",
       "name": "Folha de S.Paulo",
-      "weight": 15,
-      "x": 855,
-      "y": 525,
-      "w": 335,
-      "h": 195
+      "weight": 14,
+      "x": 883,
+      "y": 322,
+      "w": 206,
+      "h": 290
+    },
+    {
+      "id": "spieg",
+      "cat": "europe",
+      "name": "Der Spiegel",
+      "weight": 13,
+      "x": 1089,
+      "y": 322,
+      "w": 191,
+      "h": 290
     },
     {
       "id": "nat",
       "cat": "africa",
       "name": "Daily Nation",
-      "weight": 8,
-      "x": 1191,
-      "y": 329,
-      "w": 89,
-      "h": 391
+      "weight": 10,
+      "x": 883,
+      "y": 613,
+      "w": 397,
+      "h": 107
     }
   ]
 }
