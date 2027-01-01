@@ -1,141 +1,141 @@
 {
-  "timestamp": "2027-01-01T17:56:09.925Z",
-  "headline": "Swim Mistress — Fragments drifting",
-  "intensity": 0.16,
+  "timestamp": "2027-01-01T23:14:57.166Z",
+  "headline": "Swim Mistress — Still waters",
+  "intensity": 0.18,
   "ui_theme": {
     "bar_color": "#00f2ff",
     "bar_glow": "rgba(0, 242, 255, 0.5)",
     "transition_speed": "2s"
   },
   "region_weights": {
-    "namerica": 37,
-    "europe": 59,
-    "latam": 43,
-    "asia": 48,
-    "mideast": 21,
-    "oceania": 14,
-    "africa": 11
+    "namerica": 45,
+    "europe": 58,
+    "latam": 38,
+    "asia": 36,
+    "mideast": 24,
+    "oceania": 16,
+    "africa": 9
   },
   "layout": [
     {
-      "id": "clar",
-      "cat": "latam",
-      "name": "Clarín",
-      "weight": 26,
+      "id": "nyt",
+      "cat": "namerica",
+      "name": "New York Times",
+      "weight": 25,
       "x": 0,
       "y": 0,
-      "w": 275,
-      "h": 374
-    },
-    {
-      "id": "asahi",
-      "cat": "asia",
-      "name": "Asahi Shimbun",
-      "weight": 24,
-      "x": 0,
-      "y": 374,
-      "w": 275,
-      "h": 346
-    },
-    {
-      "id": "peop",
-      "cat": "asia",
-      "name": "People's Daily",
-      "weight": 24,
-      "x": 275,
-      "y": 0,
-      "w": 258,
-      "h": 368
-    },
-    {
-      "id": "guar",
-      "cat": "europe",
-      "name": "The Guardian",
-      "weight": 23,
-      "x": 275,
-      "y": 368,
-      "w": 258,
-      "h": 352
+      "w": 278,
+      "h": 367
     },
     {
       "id": "lemon",
       "cat": "europe",
       "name": "Le Monde",
-      "weight": 21,
-      "x": 533,
+      "weight": 24,
+      "x": 0,
+      "y": 367,
+      "w": 278,
+      "h": 353
+    },
+    {
+      "id": "clar",
+      "cat": "latam",
+      "name": "Clarín",
+      "weight": 24,
+      "x": 278,
       "y": 0,
-      "w": 341,
-      "h": 244
+      "w": 272,
+      "h": 360
     },
     {
       "id": "alj",
       "cat": "mideast",
       "name": "Al Jazeera",
-      "weight": 21,
-      "x": 533,
-      "y": 244,
-      "w": 341,
-      "h": 244
+      "weight": 24,
+      "x": 278,
+      "y": 360,
+      "w": 272,
+      "h": 360
     },
     {
-      "id": "nyt",
-      "cat": "namerica",
-      "name": "New York Times",
-      "weight": 20,
-      "x": 533,
-      "y": 488,
-      "w": 341,
-      "h": 232
+      "id": "guar",
+      "cat": "europe",
+      "name": "The Guardian",
+      "weight": 21,
+      "x": 549,
+      "y": 0,
+      "w": 340,
+      "h": 252
     },
     {
       "id": "wapo",
       "cat": "namerica",
       "name": "Washington Post",
-      "weight": 17,
-      "x": 873,
-      "y": 0,
-      "w": 203,
-      "h": 331
+      "weight": 20,
+      "x": 549,
+      "y": 252,
+      "w": 340,
+      "h": 240
     },
     {
-      "id": "folh",
-      "cat": "latam",
-      "name": "Folha de S.Paulo",
-      "weight": 17,
-      "x": 1077,
-      "y": 0,
-      "w": 203,
-      "h": 331
+      "id": "peop",
+      "cat": "asia",
+      "name": "People's Daily",
+      "weight": 19,
+      "x": 549,
+      "y": 492,
+      "w": 340,
+      "h": 228
     },
     {
-      "id": "spieg",
-      "cat": "europe",
-      "name": "Der Spiegel",
-      "weight": 15,
-      "x": 873,
-      "y": 331,
-      "w": 295,
-      "h": 201
+      "id": "asahi",
+      "cat": "asia",
+      "name": "Asahi Shimbun",
+      "weight": 17,
+      "x": 889,
+      "y": 0,
+      "w": 201,
+      "h": 344
     },
     {
       "id": "smh",
       "cat": "oceania",
       "name": "Sydney Morning Herald",
+      "weight": 16,
+      "x": 1091,
+      "y": 0,
+      "w": 189,
+      "h": 344
+    },
+    {
+      "id": "folh",
+      "cat": "latam",
+      "name": "Folha de S.Paulo",
       "weight": 14,
-      "x": 873,
-      "y": 532,
-      "w": 295,
-      "h": 188
+      "x": 889,
+      "y": 344,
+      "w": 293,
+      "h": 195
+    },
+    {
+      "id": "spieg",
+      "cat": "europe",
+      "name": "Der Spiegel",
+      "weight": 13,
+      "x": 889,
+      "y": 539,
+      "w": 293,
+      "h": 181
     },
     {
       "id": "nat",
       "cat": "africa",
       "name": "Daily Nation",
-      "weight": 11,
-      "x": 1168,
-      "y": 331,
-      "w": 112,
-      "h": 389
+      "weight": 9,
+      "x": 1182,
+      "y": 344,
+      "w": 98,
+      "h": 376
     }
   ]
 }
